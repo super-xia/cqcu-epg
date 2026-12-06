@@ -1608,11 +1608,11 @@
   <programme start="20261206123500 +0800" stop="20261206131100 +0800" channel="CCTV5">
     <title lang="zh">2026年世界职业拳王争霸赛</title>
   </programme>
-  <programme start="20261206131100 +0800" stop="20261206133000 +0800" channel="CCTV5">
+  <programme start="20261206131100 +0800" stop="20261206132900 +0800" channel="CCTV5">
     <title lang="zh">2026年世界泳联短池游泳锦标赛</title>
   </programme>
-  <programme start="20261206133000 +0800" stop="20261206153000 +0800" channel="CCTV5">
-    <title lang="zh">国际乒联混合团体世界杯铜牌赛</title>
+  <programme start="20261206132900 +0800" stop="20261206153000 +0800" channel="CCTV5">
+    <title lang="zh">国际乒联混合团体世界杯排位赛</title>
   </programme>
   <programme start="20261206153000 +0800" stop="20261206174000 +0800" channel="CCTV5">
     <title lang="zh">短道速滑世界巡回赛中国北京站</title>
@@ -7422,10 +7422,10 @@
   <programme start="20261206105700 +0800" stop="20261206123100 +0800" channel="广西卫视">
     <title lang="zh">黑山阻击战</title>
   </programme>
-  <programme start="20261206123100 +0800" stop="20261206133000 +0800" channel="广西卫视">
+  <programme start="20261206123100 +0800" stop="20261206132900 +0800" channel="广西卫视">
     <title lang="zh">苦菜花(31)</title>
   </programme>
-  <programme start="20261206133000 +0800" stop="20261206143000 +0800" channel="广西卫视">
+  <programme start="20261206132900 +0800" stop="20261206143000 +0800" channel="广西卫视">
     <title lang="zh">苦菜花(32)</title>
   </programme>
   <programme start="20261206143000 +0800" stop="20261206153000 +0800" channel="广西卫视">
@@ -8322,10 +8322,10 @@
   <programme start="20261206123200 +0800" stop="20261206131900 +0800" channel="河南卫视">
     <title lang="zh">西游记续(2)</title>
   </programme>
-  <programme start="20261206131900 +0800" stop="20261206134200 +0800" channel="河南卫视">
+  <programme start="20261206131900 +0800" stop="20261206134300 +0800" channel="河南卫视">
     <title lang="zh">快乐人生</title>
   </programme>
-  <programme start="20261206134200 +0800" stop="20261206142400 +0800" channel="河南卫视">
+  <programme start="20261206134300 +0800" stop="20261206142400 +0800" channel="河南卫视">
     <title lang="zh">西游记续(3)</title>
   </programme>
   <programme start="20261206142400 +0800" stop="20261206144700 +0800" channel="河南卫视">
@@ -9810,10 +9810,10 @@
   <programme start="20261206121400 +0800" stop="20261206130400 +0800" channel="山东卫视">
     <title lang="zh">雪豹(31)</title>
   </programme>
-  <programme start="20261206130400 +0800" stop="20261206134500 +0800" channel="山东卫视">
+  <programme start="20261206130400 +0800" stop="20261206134300 +0800" channel="山东卫视">
     <title lang="zh">雪豹(32)</title>
   </programme>
-  <programme start="20261206134500 +0800" stop="20261206142800 +0800" channel="山东卫视">
+  <programme start="20261206134300 +0800" stop="20261206142800 +0800" channel="山东卫视">
     <title lang="zh">雪豹(33)</title>
   </programme>
   <programme start="20261206142800 +0800" stop="20261206150600 +0800" channel="山东卫视">
@@ -10710,10 +10710,10 @@
   <programme start="20261206122500 +0800" stop="20261206122800 +0800" channel="天津卫视">
     <title lang="zh">天气预报</title>
   </programme>
-  <programme start="20261206122800 +0800" stop="20261206133700 +0800" channel="天津卫视">
+  <programme start="20261206122800 +0800" stop="20261206133800 +0800" channel="天津卫视">
     <title lang="zh">康熙微服私访记Ⅱ(9)</title>
   </programme>
-  <programme start="20261206133700 +0800" stop="20261206144400 +0800" channel="天津卫视">
+  <programme start="20261206133800 +0800" stop="20261206144400 +0800" channel="天津卫视">
     <title lang="zh">康熙微服私访记Ⅱ(10)</title>
   </programme>
   <programme start="20261206144400 +0800" stop="20261206155100 +0800" channel="天津卫视">
@@ -10980,49 +10980,49 @@
   <programme start="20261206131500 +0800" stop="20261206132100 +0800" channel="西藏卫视">
     <title lang="zh">宣传片</title>
   </programme>
-  <programme start="20261206132100 +0800" stop="20261206134100 +0800" channel="西藏卫视">
+  <programme start="20261206132100 +0800" stop="20261206134700 +0800" channel="西藏卫视">
     <title lang="zh">从喜马拉雅到大海之南(3)</title>
   </programme>
-  <programme start="20261206134100 +0800" stop="20261206134200 +0800" channel="西藏卫视">
+  <programme start="20261206134700 +0800" stop="20261206134800 +0800" channel="西藏卫视">
     <title lang="zh">宣传片</title>
   </programme>
-  <programme start="20261206134200 +0800" stop="20261206142200 +0800" channel="西藏卫视">
+  <programme start="20261206134800 +0800" stop="20261206142700 +0800" channel="西藏卫视">
     <title lang="zh">黄雀(16)</title>
   </programme>
-  <programme start="20261206142200 +0800" stop="20261206142400 +0800" channel="西藏卫视">
+  <programme start="20261206142700 +0800" stop="20261206142900 +0800" channel="西藏卫视">
     <title lang="zh">宣传片</title>
   </programme>
-  <programme start="20261206142400 +0800" stop="20261206143400 +0800" channel="西藏卫视">
+  <programme start="20261206142900 +0800" stop="20261206143900 +0800" channel="西藏卫视">
     <title lang="zh">珠峰讲堂(527)</title>
   </programme>
-  <programme start="20261206143400 +0800" stop="20261206143500 +0800" channel="西藏卫视">
+  <programme start="20261206143900 +0800" stop="20261206144000 +0800" channel="西藏卫视">
     <title lang="zh">宣传片</title>
   </programme>
-  <programme start="20261206143500 +0800" stop="20261206145000 +0800" channel="西藏卫视">
+  <programme start="20261206144000 +0800" stop="20261206145500 +0800" channel="西藏卫视">
     <title lang="zh">午间新闻</title>
   </programme>
-  <programme start="20261206145000 +0800" stop="20261206145100 +0800" channel="西藏卫视">
+  <programme start="20261206145500 +0800" stop="20261206145600 +0800" channel="西藏卫视">
     <title lang="zh">宣传片</title>
   </programme>
-  <programme start="20261206145100 +0800" stop="20261206152100 +0800" channel="西藏卫视">
+  <programme start="20261206145600 +0800" stop="20261206152600 +0800" channel="西藏卫视">
     <title lang="zh">美丽西藏</title>
   </programme>
-  <programme start="20261206152100 +0800" stop="20261206152200 +0800" channel="西藏卫视">
+  <programme start="20261206152600 +0800" stop="20261206152700 +0800" channel="西藏卫视">
     <title lang="zh">宣传片</title>
   </programme>
-  <programme start="20261206152200 +0800" stop="20261206160600 +0800" channel="西藏卫视">
+  <programme start="20261206152700 +0800" stop="20261206161100 +0800" channel="西藏卫视">
     <title lang="zh">黄雀(17)</title>
   </programme>
-  <programme start="20261206160600 +0800" stop="20261206160800 +0800" channel="西藏卫视">
+  <programme start="20261206161100 +0800" stop="20261206161300 +0800" channel="西藏卫视">
     <title lang="zh">宣传片</title>
   </programme>
-  <programme start="20261206160800 +0800" stop="20261206165300 +0800" channel="西藏卫视">
+  <programme start="20261206161300 +0800" stop="20261206165800 +0800" channel="西藏卫视">
     <title lang="zh">黄雀(18)</title>
   </programme>
-  <programme start="20261206165300 +0800" stop="20261206165400 +0800" channel="西藏卫视">
+  <programme start="20261206165800 +0800" stop="20261206165900 +0800" channel="西藏卫视">
     <title lang="zh">宣传片</title>
   </programme>
-  <programme start="20261206165400 +0800" stop="20261206173900 +0800" channel="西藏卫视">
+  <programme start="20261206165900 +0800" stop="20261206173900 +0800" channel="西藏卫视">
     <title lang="zh">黄雀(19)</title>
   </programme>
   <programme start="20261206173900 +0800" stop="20261206174000 +0800" channel="西藏卫视">
@@ -11418,10 +11418,10 @@
   <programme start="20261206115200 +0800" stop="20261206124600 +0800" channel="新疆卫视">
     <title lang="zh">闯关东(19)</title>
   </programme>
-  <programme start="20261206124600 +0800" stop="20261206134400 +0800" channel="新疆卫视">
+  <programme start="20261206124600 +0800" stop="20261206134200 +0800" channel="新疆卫视">
     <title lang="zh">闯关东(20)</title>
   </programme>
-  <programme start="20261206134400 +0800" stop="20261206140000 +0800" channel="新疆卫视">
+  <programme start="20261206134200 +0800" stop="20261206140000 +0800" channel="新疆卫视">
     <title lang="zh">家园Ⅱ</title>
   </programme>
   <programme start="20261206140000 +0800" stop="20261206143500 +0800" channel="新疆卫视">
@@ -16515,11 +16515,11 @@
   <programme start="20261206123500 +0800" stop="20261206131100 +0800" channel="cq351">
     <title lang="zh">2026年世界职业拳王争霸赛</title>
   </programme>
-  <programme start="20261206131100 +0800" stop="20261206133000 +0800" channel="cq351">
+  <programme start="20261206131100 +0800" stop="20261206132900 +0800" channel="cq351">
     <title lang="zh">2026年世界泳联短池游泳锦标赛</title>
   </programme>
-  <programme start="20261206133000 +0800" stop="20261206153000 +0800" channel="cq351">
-    <title lang="zh">国际乒联混合团体世界杯铜牌赛</title>
+  <programme start="20261206132900 +0800" stop="20261206153000 +0800" channel="cq351">
+    <title lang="zh">国际乒联混合团体世界杯排位赛</title>
   </programme>
   <programme start="20261206153000 +0800" stop="20261206174000 +0800" channel="cq351">
     <title lang="zh">短道速滑世界巡回赛中国北京站</title>
@@ -21693,10 +21693,10 @@
   <programme start="20261206121400 +0800" stop="20261206130400 +0800" channel="cq370">
     <title lang="zh">雪豹(31)</title>
   </programme>
-  <programme start="20261206130400 +0800" stop="20261206134500 +0800" channel="cq370">
+  <programme start="20261206130400 +0800" stop="20261206134300 +0800" channel="cq370">
     <title lang="zh">雪豹(32)</title>
   </programme>
-  <programme start="20261206134500 +0800" stop="20261206142800 +0800" channel="cq370">
+  <programme start="20261206134300 +0800" stop="20261206142800 +0800" channel="cq370">
     <title lang="zh">雪豹(33)</title>
   </programme>
   <programme start="20261206142800 +0800" stop="20261206150600 +0800" channel="cq370">
